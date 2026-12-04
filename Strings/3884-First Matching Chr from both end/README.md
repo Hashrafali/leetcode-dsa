@@ -8,7 +8,7 @@ If no matching position exists, return -1.
 ## Approach
 Compare characters from opposite ends of the string.
 
-Start from index 0 and compare `s[i]` with `s[n - i - 1]`.
+Start from index 0 and compare `s[i]` with `s[n - i - 1]`
 
 If both characters match, return the current index immediately.
 
